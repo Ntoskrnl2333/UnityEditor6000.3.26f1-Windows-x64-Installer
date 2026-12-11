@@ -11,10 +11,11 @@ All installers are uploaded in split archive format (`*.zip.001`, `*.zip.002`, â
 
 1. Download all parts of your desired installer (e.g. `*.zip.001`, `*.zip.002`, â€¦, and finally `*.zip.0??`).  
 2. Use a decompresser to extract from the first part:
-    *For example, 7-Zip CLI:*
-    ```
-    7z.exe x <Installer Name Here>.7z.001
-    ```
+
+   *For example, 7-Zip CLI:*
+   ```
+   7z.exe x <Installer Name Here>.zip.001
+   ```
 
 ### Installation
 
