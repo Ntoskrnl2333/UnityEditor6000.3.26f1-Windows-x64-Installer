@@ -1,7 +1,7 @@
 This repository hosts the Windows AMD64 installer of **Unity Editor 6000.3.26f1 (LTS)** along with Target Platform Support Moudles installers.  
-All installers are uploaded in split archive format (`*.7z.001`, `*.7z.002`, …) to work around GitHub’s file size limits.
+All installers are uploaded in split archive format (`*.zip.001`, `*.zip.002`, …) to work around GitHub's file size limits.
 
-*Note: Download **all** parts of the archive you want (e.g. `*.7z.001` ~ `*.7z.0??`) before extraction. If any part is missing, 7-Zip will refuse to extract.*
+*Note: Download **all** parts of the archive you want (e.g. `*.zip.001` ~ `*.zip.0??`) before extraction. If any part is missing, it will be refused to extract.*
 
 ---
 
@@ -9,8 +9,9 @@ All installers are uploaded in split archive format (`*.7z.001`, `*.7z.002`, …
 
 ### Download & Extract
 
-1. Download all parts of your desired installer (e.g. `*.7z.001`, `*.7z.002`, …, and finally `*.7z.0??`).  
-2. Use 7-Zip to extract from the first part:
+1. Download all parts of your desired installer (e.g. `*.zip.001`, `*.zip.002`, …, and finally `*.zip.0??`).  
+2. Use a decompresser to extract from the first part:
+    *For example, 7-Zip CLI:*
     ```
     7z.exe x <Installer Name Here>.7z.001
     ```
